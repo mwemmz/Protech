@@ -100,12 +100,27 @@ footer{border-top:1px solid var(--line);padding:30px 0 100px;font-size:13px;colo
  .phone{position:sticky;top:100px}
  .visit-flow{grid-template-columns:1fr 1fr;gap:90px}
 }
+/* hero: headline up top, action at the thumb, the car in between */
+.brand small{font-size:10px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);border-left:1px solid var(--line);padding-left:12px}
+.hero{align-items:stretch}
+.hero .wrap{margin:0 auto;display:flex;flex-direction:column;justify-content:space-between;padding-top:104px;padding-bottom:34px}
+.hero h1{font-size:clamp(28px,8.6vw,96px);text-shadow:0 2px 30px #000a}
+.cta{display:grid;justify-items:start;gap:14px}
+.cta .btn{min-height:58px;padding:0 34px}
+.cta p{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#d3d7dd}
+.hero:after,.hero:after{background:linear-gradient(#0c0e11ee,#0c0e11aa 24%,#0c0e1100 46%,#0c0e1100 68%,#0c0e11 98%)}
+@media(max-width:859px){.cta{justify-items:stretch;text-align:center}}
+@media(min-width:860px){
+ .hero .wrap{justify-content:center;gap:44px}
+ .hero h1{font-size:clamp(56px,6.6vw,96px)}
+ .hero:after{background:linear-gradient(#0c0e1188,#0c0e1100 20%,#0c0e1100 72%,#0c0e11 99%),linear-gradient(90deg,#0c0e11ee,#0c0e1199 36%,#0c0e1100 64%)}
+}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
- <a class="brand" href="#top"><img src="img/logo.jpg" alt="">PRO-TECH</a>
+ <a class="brand" href="#top"><img src="img/logo.jpg" alt="">PRO-TECH<small>Concept</small></a>
  <nav><a href="#work">Workshop</a><a href="#book">Book</a><a href="#visit">Visit</a></nav>
  <a class="btn" href="#book">Book</a>
 </div></header>
@@ -114,11 +129,8 @@ footer{border-top:1px solid var(--line);padding:30px 0 100px;font-size:13px;colo
 <div class="hero">
  <picture><source media="(min-width:860px)" srcset="img/hero-wide.jpg"><img src="img/hero.jpg" alt="A black BMW with its bonnet open in a workshop, with another car raised on a lift behind"></picture>
  <div class="wrap">
-  <p class="eye">Alick Nkhata Road, Lusaka</p>
-  <h1>Built to<br>look after<br><span>serious cars.</span></h1>
-  <p class="lead">One-stop auto care, from a routine check-up to lifting the engine out.</p>
-  <div class="row"><a class="btn" href="#book">Book your car in →</a><a class="btn ghost" href="#work">See the workshop</a></div>
-  <div class="meta"><span>Pro-Tech Car Garage Services</span><span>Website concept, not the official site</span></div>
+  <h1>Serious cars.<br><span>Serious care.</span></h1>
+  <div class="cta"><a class="btn" href="#book">Book your car in →</a><p>Alick Nkhata Road, Lusaka</p></div>
  </div>
 </div>
 
