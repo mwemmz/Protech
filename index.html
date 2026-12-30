@@ -36,7 +36,7 @@ nav{display:none;gap:34px;font-size:13px;letter-spacing:.14em;text-transform:upp
 nav a:hover{color:var(--sky)}
 header .btn{min-height:38px;padding:0 20px}
 .hero{min-height:100svh;position:relative;display:flex;align-items:flex-end;overflow:hidden}
-.hero>img{position:absolute;inset:0;object-position:50% 40%;animation:in 2.4s cubic-bezier(.2,.7,.2,1) both}
+.hero>picture>img{position:absolute;inset:0;object-position:50% 40%;animation:in 2.4s cubic-bezier(.2,.7,.2,1) both}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(#0c0e1199,#0c0e1100 24%,#0c0e1188 56%,#0c0e11 97%),linear-gradient(90deg,#0c0e1180,#0c0e1100 65%)}
 .hero .wrap{position:relative;z-index:1;width:100%;padding-bottom:34px}
 .hero h1 span{color:var(--sky)}
@@ -88,7 +88,8 @@ footer{border-top:1px solid var(--line);padding:30px 0 100px;font-size:13px;colo
 .js .rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
 .js .rv.see{opacity:1;transform:none}
 @media(min-width:860px){
- .hero>img{left:auto;width:55%;object-position:50% 55%;-webkit-mask-image:linear-gradient(90deg,#0000,#000 38%);mask-image:linear-gradient(90deg,#0000,#000 38%)}
+ .hero>picture>img{object-position:70% 40%}
+ .hero:after{background:linear-gradient(#0c0e1199,#0c0e1100 22%,#0c0e1100 62%,#0c0e11 98%),linear-gradient(90deg,#0c0e11e6,#0c0e1199 38%,#0c0e1100 68%)}
  .hero h1{font-size:clamp(34px,6vw,86px)}
  nav{display:flex}.bar{display:none}footer{padding-bottom:30px}
  section{padding:140px 0}
@@ -111,7 +112,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 100px;font-size:13px;colo
 
 <main id="top">
 <div class="hero">
- <img src="img/hero.jpg" alt="A black BMW with its bonnet open in a workshop, with another car raised on a lift behind">
+ <picture><source media="(min-width:860px)" srcset="img/hero-wide.jpg"><img src="img/hero.jpg" alt="A black BMW with its bonnet open in a workshop, with another car raised on a lift behind"></picture>
  <div class="wrap">
   <p class="eye">Alick Nkhata Road, Lusaka</p>
   <h1>Built to<br>look after<br><span>serious cars.</span></h1>
